@@ -1,0 +1,675 @@
+/* ===================================================================
+   Swagger UI — Dark Monokai Theme
+   Based on swagger-ui-themes/theme-monokai by Mark Ostrander
+   Extended with full dark background and font-color overrides
+   =================================================================== */
+
+/* --- Monokai Palette ---
+   bg:           #272822
+   bg-lighter:   #2e2f2a
+   bg-subtle:    #3e3d32
+   bg-highlight: #49483e
+   text:         #f8f8f2
+   text-muted:   #b0b0a8
+   comment:      #75715e
+   yellow:       #e6db74
+   green:        #a6e22e
+   orange:       #fd971f
+   pink:         #f92672
+   purple:       #ae81ff
+   cyan:         #66d9ef
+   border:       #525252
+   --------------------------------- */
+
+/* ── Page & Global ────────────────────────────────────────────────── */
+
+html, body {
+  background: #272822 !important;
+}
+
+.swagger-ui {
+  color: #f8f8f2;
+}
+
+.swagger-ui html {
+  box-sizing: border-box;
+}
+
+.swagger-ui .wrapper {
+  background: #272822;
+}
+
+/* ── Topbar ───────────────────────────────────────────────────────── */
+
+.swagger-ui .topbar {
+  background-color: #1e1f1a !important;
+  border-bottom: 1px solid #3e3d32;
+}
+
+.swagger-ui .topbar a {
+  color: #a6e22e;
+}
+
+.swagger-ui .topbar .download-url-wrapper input[type=text] {
+  background: #3e3d32;
+  color: #f8f8f2;
+  border: 1px solid #525252;
+}
+
+.swagger-ui .topbar .download-url-wrapper .download-url-button {
+  background: #a6e22e;
+  color: #272822;
+}
+
+/* ── Info Section ─────────────────────────────────────────────────── */
+
+.swagger-ui .info .title {
+  color: #f8f8f2;
+}
+
+.swagger-ui .info .title small {
+  background: #49483e;
+}
+
+.swagger-ui .info .title small pre {
+  color: #e6db74;
+}
+
+.swagger-ui .info p,
+.swagger-ui .info li,
+.swagger-ui .info table {
+  color: #b0b0a8;
+}
+
+.swagger-ui .info a {
+  color: #66d9ef;
+}
+
+.swagger-ui .info a:hover {
+  color: #a6e22e;
+}
+
+.swagger-ui .info .base-url {
+  color: #75715e;
+}
+
+.swagger-ui .info code {
+  background: #3e3d32;
+  color: #ae81ff;
+}
+
+.swagger-ui .info > div {
+  color: #b0b0a8;
+}
+
+/* ── Scheme Container ─────────────────────────────────────────────── */
+
+.swagger-ui .scheme-container {
+  background: #2e2f2a;
+  border-bottom: 1px solid #3e3d32;
+  box-shadow: none;
+}
+
+.swagger-ui .scheme-container .schemes > label {
+  color: #f8f8f2;
+}
+
+/* ── Auth Buttons ─────────────────────────────────────────────────── */
+
+.swagger-ui .btn.authorize {
+  color: #a6e22e;
+  border-color: #a6e22e;
+}
+
+.swagger-ui .btn.authorize svg {
+  fill: #a6e22e;
+}
+
+.swagger-ui .btn {
+  color: #f8f8f2;
+  border-color: #525252;
+}
+
+.swagger-ui .btn:hover {
+  box-shadow: 0 0 6px rgba(166, 226, 46, .3);
+}
+
+.swagger-ui .btn.cancel {
+  color: #f92672;
+  border-color: #f92672;
+}
+
+.swagger-ui .btn.execute {
+  color: #fff;
+  border-color: #66d9ef;
+}
+
+@keyframes pulse {
+  0% {
+    color: #fff;
+    background: #66d9ef;
+    box-shadow: 0 0 0 0 rgba(102, 217, 239, .7);
+  }
+  70% {
+    box-shadow: 0 0 0 5px rgba(102, 217, 239, 0);
+  }
+  100% {
+    color: #fff;
+    background: #66d9ef;
+    box-shadow: 0 0 0 0 rgba(102, 217, 239, 0);
+  }
+}
+
+@-webkit-keyframes pulse {
+  0% {
+    color: #fff;
+    background: #66d9ef;
+    box-shadow: 0 0 0 0 rgba(102, 217, 239, .7);
+  }
+  70% {
+    box-shadow: 0 0 0 5px rgba(102, 217, 239, 0);
+  }
+  100% {
+    color: #fff;
+    background: #66d9ef;
+    box-shadow: 0 0 0 0 rgba(102, 217, 239, 0);
+  }
+}
+
+/* ── Operation Blocks ─────────────────────────────────────────────── */
+
+.swagger-ui .opblock-tag {
+  color: #f8f8f2;
+  border-color: #3e3d32;
+}
+
+.swagger-ui .opblock-tag:hover {
+  background: rgba(255, 255, 255, .04);
+}
+
+.swagger-ui .opblock-tag small {
+  color: #75715e;
+}
+
+.swagger-ui .opblock {
+  border-color: #525252;
+  box-shadow: 0 0 4px rgba(0, 0, 0, .4);
+}
+
+.swagger-ui .opblock.is-open .opblock-summary {
+  border-color: #525252;
+}
+
+.swagger-ui .opblock.opblock-get {
+  background: rgba(102, 217, 239, .08);
+  border-color: #66d9ef;
+}
+.swagger-ui .opblock.opblock-get .opblock-summary-method {
+  background: #66d9ef;
+  color: #272822;
+}
+.swagger-ui .opblock.opblock-get .opblock-summary {
+  border-color: #66d9ef;
+}
+
+.swagger-ui .opblock.opblock-post {
+  background: rgba(166, 226, 46, .08);
+  border-color: #a6e22e;
+}
+.swagger-ui .opblock.opblock-post .opblock-summary-method {
+  background: #a6e22e;
+  color: #272822;
+}
+.swagger-ui .opblock.opblock-post .opblock-summary {
+  border-color: #a6e22e;
+}
+
+.swagger-ui .opblock.opblock-put {
+  background: rgba(253, 151, 31, .08);
+  border-color: #fd971f;
+}
+.swagger-ui .opblock.opblock-put .opblock-summary-method {
+  background: #fd971f;
+  color: #272822;
+}
+.swagger-ui .opblock.opblock-put .opblock-summary {
+  border-color: #fd971f;
+}
+
+.swagger-ui .opblock.opblock-delete {
+  background: rgba(249, 38, 114, .08);
+  border-color: #f92672;
+}
+.swagger-ui .opblock.opblock-delete .opblock-summary-method {
+  background: #f92672;
+  color: #fff;
+}
+.swagger-ui .opblock.opblock-delete .opblock-summary {
+  border-color: #f92672;
+}
+
+.swagger-ui .opblock.opblock-patch {
+  background: rgba(230, 219, 116, .08);
+  border-color: #e6db74;
+}
+.swagger-ui .opblock.opblock-patch .opblock-summary-method {
+  background: #e6db74;
+  color: #272822;
+}
+.swagger-ui .opblock.opblock-patch .opblock-summary {
+  border-color: #e6db74;
+}
+
+.swagger-ui .opblock.opblock-head {
+  background: rgba(174, 129, 255, .08);
+  border-color: #ae81ff;
+}
+.swagger-ui .opblock.opblock-head .opblock-summary-method {
+  background: #ae81ff;
+  color: #272822;
+}
+.swagger-ui .opblock.opblock-head .opblock-summary {
+  border-color: #ae81ff;
+}
+
+.swagger-ui .opblock.opblock-options {
+  background: rgba(102, 217, 239, .06);
+  border-color: #4db8cc;
+}
+.swagger-ui .opblock.opblock-options .opblock-summary-method {
+  background: #4db8cc;
+  color: #272822;
+}
+.swagger-ui .opblock.opblock-options .opblock-summary {
+  border-color: #4db8cc;
+}
+
+.swagger-ui .opblock.opblock-deprecated {
+  opacity: .6;
+  background: #2e2f2a;
+  border-color: #525252;
+}
+.swagger-ui .opblock.opblock-deprecated .opblock-summary-method {
+  background: #75715e;
+}
+.swagger-ui .opblock.opblock-deprecated .opblock-summary {
+  border-color: #525252;
+}
+
+/* ── Operation inner text ─────────────────────────────────────────── */
+
+.swagger-ui .opblock .opblock-summary-path,
+.swagger-ui .opblock .opblock-summary-path__deprecated {
+  color: #f8f8f2;
+}
+
+.swagger-ui .opblock .opblock-summary-description {
+  color: #b0b0a8;
+}
+
+.swagger-ui .opblock .opblock-section-header {
+  background: #2e2f2a;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, .3);
+}
+
+.swagger-ui .opblock .opblock-section-header h4 {
+  color: #f8f8f2;
+}
+
+.swagger-ui .opblock .opblock-section-header label {
+  color: #f8f8f2;
+}
+
+.swagger-ui .opblock-description-wrapper p,
+.swagger-ui .opblock-title_normal p {
+  color: #b0b0a8;
+}
+
+.swagger-ui .opblock-description-wrapper h4,
+.swagger-ui .opblock-title_normal h4,
+.swagger-ui .opblock-description-wrapper,
+.swagger-ui .opblock-title_normal {
+  color: #f8f8f2;
+}
+
+/* ── Tabs ─────────────────────────────────────────────────────────── */
+
+.swagger-ui .tab li {
+  color: #b0b0a8;
+}
+
+.swagger-ui .tab li.active {
+  color: #f8f8f2;
+}
+
+.swagger-ui .tab li:first-of-type:after {
+  background: rgba(255, 255, 255, .15);
+}
+
+/* ── Parameters / Table ───────────────────────────────────────────── */
+
+.swagger-ui .parameter__name {
+  color: #f8f8f2;
+}
+
+.swagger-ui .parameter__name.required:after {
+  color: #f92672;
+}
+
+.swagger-ui .parameter__in {
+  color: #75715e;
+}
+
+.swagger-ui .parameters-col_description p {
+  color: #b0b0a8;
+}
+
+.swagger-ui table thead tr td,
+.swagger-ui table thead tr th {
+  color: #a6e22e;
+  border-bottom-color: #3e3d32;
+}
+
+.swagger-ui table.headers td {
+  color: #b0b0a8;
+}
+
+.swagger-ui table tbody tr td {
+  color: #f8f8f2;
+}
+
+.swagger-ui .response-col_status {
+  color: #f8f8f2;
+}
+
+.swagger-ui .response-col_status .response-undocumented {
+  color: #75715e;
+}
+
+.swagger-ui .responses-inner h4,
+.swagger-ui .responses-inner h5 {
+  color: #f8f8f2;
+}
+
+/* ── Code / Pre blocks ────────────────────────────────────────────── */
+
+.swagger-ui .opblock-body pre {
+  background: #1e1f1a;
+  color: #f8f8f2;
+  border: 1px solid #3e3d32;
+}
+
+.swagger-ui .opblock-body pre span {
+  color: #f8f8f2 !important;
+}
+
+.swagger-ui .response-col_description__inner span {
+  background: #1e1f1a;
+  border: 1px solid #3e3d32;
+  color: #f8f8f2;
+}
+
+.swagger-ui textarea {
+  background: #3e3d32;
+  color: #f8f8f2;
+  border: 1px solid #525252;
+}
+
+.swagger-ui textarea:focus {
+  border-color: #66d9ef;
+}
+
+.swagger-ui textarea.curl {
+  background: #1e1f1a;
+  color: #a6e22e;
+  border: 1px solid #3e3d32;
+}
+
+/* ── Inputs / Selects ─────────────────────────────────────────────── */
+
+.swagger-ui select {
+  background-color: #3e3d32;
+  color: #f8f8f2;
+  border-color: #525252;
+  box-shadow: none;
+}
+
+.swagger-ui select[multiple] {
+  background: #3e3d32;
+}
+
+.swagger-ui input[type=email],
+.swagger-ui input[type=password],
+.swagger-ui input[type=search],
+.swagger-ui input[type=text] {
+  background: #3e3d32;
+  color: #f8f8f2;
+  border-color: #525252;
+}
+
+.swagger-ui input[type=email]:focus,
+.swagger-ui input[type=password]:focus,
+.swagger-ui input[type=search]:focus,
+.swagger-ui input[type=text]:focus {
+  border-color: #66d9ef;
+}
+
+.swagger-ui input[type=email].invalid,
+.swagger-ui input[type=password].invalid,
+.swagger-ui input[type=search].invalid,
+.swagger-ui input[type=text].invalid {
+  border-color: #f92672;
+  background: rgba(249, 38, 114, .15);
+}
+
+.swagger-ui label {
+  color: #f8f8f2;
+}
+
+/* ── Models Section ───────────────────────────────────────────────── */
+
+.swagger-ui section.models {
+  border-color: #3e3d32;
+}
+
+.swagger-ui section.models.is-open h4 {
+  border-bottom-color: #3e3d32;
+}
+
+.swagger-ui section.models h4 {
+  color: #b0b0a8;
+}
+
+.swagger-ui section.models h4:hover {
+  background: rgba(255, 255, 255, .04);
+}
+
+.swagger-ui section.models h5 {
+  color: #b0b0a8;
+}
+
+.swagger-ui section.models .model-container {
+  background: rgba(255, 255, 255, .04);
+}
+
+.swagger-ui section.models .model-container:hover {
+  background: rgba(255, 255, 255, .07);
+}
+
+.swagger-ui .model {
+  color: #f8f8f2;
+}
+
+.swagger-ui .model-title {
+  color: #e6db74;
+}
+
+.swagger-ui .model-hint {
+  background: rgba(0, 0, 0, .8);
+  color: #f8f8f2;
+}
+
+.swagger-ui .model-toggle:after {
+  filter: invert(1);
+}
+
+.swagger-ui .model-box {
+  background: rgba(255, 255, 255, .05);
+}
+
+.swagger-ui .prop-type {
+  color: #66d9ef;
+}
+
+.swagger-ui .prop-format {
+  color: #75715e;
+}
+
+/* ── Dialog / Modal ───────────────────────────────────────────────── */
+
+.swagger-ui .dialog-ux .modal-ux {
+  background: #2e2f2a;
+  border-color: #3e3d32;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, .6);
+}
+
+.swagger-ui .dialog-ux .modal-ux-header {
+  border-bottom-color: #3e3d32;
+}
+
+.swagger-ui .dialog-ux .modal-ux-header h3 {
+  color: #f8f8f2;
+}
+
+.swagger-ui .dialog-ux .modal-ux-content p {
+  color: #b0b0a8;
+}
+
+.swagger-ui .dialog-ux .modal-ux-content h4 {
+  color: #f8f8f2;
+}
+
+.swagger-ui .auth-container {
+  border-bottom-color: #3e3d32;
+}
+
+.swagger-ui .scopes h2 {
+  color: #f8f8f2;
+}
+
+/* ── Errors ───────────────────────────────────────────────────────── */
+
+.swagger-ui .errors-wrapper {
+  background: rgba(249, 38, 114, .1);
+  border-color: #f92672;
+}
+
+.swagger-ui .errors-wrapper .errors h4 {
+  color: #f8f8f2;
+}
+
+.swagger-ui .errors-wrapper hgroup h4 {
+  color: #f8f8f2;
+}
+
+/* ── Checkbox ─────────────────────────────────────────────────────── */
+
+.swagger-ui .checkbox {
+  color: #f8f8f2;
+}
+
+.swagger-ui .checkbox p {
+  color: #b0b0a8 !important;
+}
+
+.swagger-ui .checkbox input[type=checkbox] + label > .item {
+  background: #3e3d32;
+  box-shadow: 0 0 0 2px #3e3d32;
+}
+
+/* ── Loading ──────────────────────────────────────────────────────── */
+
+.swagger-ui .loading-container .loading:after {
+  color: #f8f8f2;
+}
+
+.swagger-ui .loading-container .loading:before {
+  border-color: rgba(255, 255, 255, .1);
+  border-top-color: #a6e22e;
+}
+
+/* ── SVGs & Icons ─────────────────────────────────────────────────── */
+
+.swagger-ui .expand-methods svg,
+.swagger-ui .expand-operation svg {
+  fill: #75715e;
+}
+
+.swagger-ui .expand-methods:hover svg {
+  fill: #f8f8f2;
+}
+
+.swagger-ui .authorization__btn svg {
+  fill: #a6e22e;
+}
+
+.swagger-ui .opblock-tag svg {
+  fill: #75715e;
+}
+
+/* ── Scrollbar (WebKit) ───────────────────────────────────────────── */
+
+.swagger-ui ::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+.swagger-ui ::-webkit-scrollbar-track {
+  background: #272822;
+}
+
+.swagger-ui ::-webkit-scrollbar-thumb {
+  background: #525252;
+  border-radius: 4px;
+}
+
+.swagger-ui ::-webkit-scrollbar-thumb:hover {
+  background: #75715e;
+}
+
+/* ── Misc Overrides ───────────────────────────────────────────────── */
+
+.swagger-ui .opblock-tag-section {
+  border-bottom: 1px solid #3e3d32;
+}
+
+.swagger-ui .response-col_links {
+  color: #b0b0a8;
+}
+
+.swagger-ui .btn-group .btn {
+  border-color: #525252;
+}
+
+.swagger-ui .copy-to-clipboard {
+  background: #3e3d32;
+}
+
+.swagger-ui .copy-to-clipboard button {
+  background: #3e3d32;
+}
+
+.swagger-ui .microlight {
+  background: #1e1f1a !important;
+  color: #f8f8f2 !important;
+  border: 1px solid #3e3d32;
+}
+
+.swagger-ui .renderedMarkdown p {
+  color: #b0b0a8;
+}
+
+.swagger-ui .markdown p,
+.swagger-ui .markdown pre {
+  color: #b0b0a8;
+}
